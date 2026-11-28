@@ -1,1 +1,1 @@
-Este es mi primer archivo de prueba con Git y GitHub.
+Estoy aprendiendo a trabajar colaborativamente con Git y GitHub; esta interesante.
