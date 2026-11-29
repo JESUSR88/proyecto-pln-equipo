@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Archivos específicos del proyecto de PLN
+# ==========================================
+
+# Datos originales y procesados
+data/raw/
+data/processed/
+
+# Modelos y pesos entrenados
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+
+# Archivos temporales de experimentación
+*.tmp
+*.temp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
