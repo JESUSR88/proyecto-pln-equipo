@@ -1,0 +1,56 @@
+# Configuración general del proyecto (todas las rutas son relativas a la raíz del proyecto)
+semilla: 42
+
+rutas:
+  crudos: data/raw            # offendes_train.csv, offendes_validation.csv, offendes_test.csv
+  procesados: data/processed  # se genera al ejecutar (no hace falta copiarlo)
+  particiones: data/splits
+  modelos: models
+  resultados: results
+
+# Carpeta de cada tipo de resultado (dentro de results/)
+carpetas_resultados:
+  datos: results/1_datos                          # reportes de limpieza y particiones
+  sencillo: results/2_modelo_sencillo             # decisiones y validación de M1/M2
+  robertuito: results/3_robertuito                # decisiones y validación de M3/M4
+  corridas_robertuito: results/3_robertuito/corridas   # probabilidades de cada corrida (.npz)
+  examen: results/4_examen                        # métricas y pruebas estadísticas en el examen final
+  errores: results/5_errores                      # análisis de errores y sesgo
+  pred_validacion: results/predicciones/validacion
+  pred_examen: results/predicciones/examen
+
+datos:
+  columna_texto: comment
+  columna_etiqueta: label
+  clases: ["NO", "NOE", "OFG", "OFP"]          # entre comillas: YAML lee NO como "falso"
+  clases_ofensivas: ["OFP", "OFG"]
+
+particiones:
+  n_folds: 5
+
+modelo_sencillo:
+  ngramas_palabras: [1, 2]
+  ngramas_caracteres: [2, 5]
+  min_df: 2
+  usar_caracteres: true
+  rejilla_C: [0.5, 2, 8, 32, 128, 512]   # se elige el mejor C por F1 macro en validación cruzada
+  max_iter: 1000
+  alfas_sensibilidad: [0, 0.25, 0.5, 0.75, 1]
+  remuestreo_opcional: [smote, sobremuestreo, submuestreo]   # comparación secundaria (sección 6); [] para omitir
+
+evaluacion:
+  bootstrap_n: 10000
+  confianza: 0.95
+  minimo_por_grupo: 30
+
+robertuito:
+  nombre: pysentimiento/robertuito-base-uncased
+  sistemas: {M3: 0.0, M4: 1.0}       # nombre: intensidad del peso extra (alfa)
+  rejilla_lr: [0.00002, 0.00005]
+  alfas_sensibilidad: [0.25, 0.5, 0.75]
+  lote: 32
+  epocas_max: 5
+  paciencia: 2
+  warmup: 0.1
+  weight_decay: 0.01
+  max_len: 128

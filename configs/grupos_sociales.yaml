@@ -1,0 +1,9 @@
+# Listas de palabras para detectar qué comentarios mencionan un grupo social (métrica de FPR por grupo).
+# Se buscan como palabras completas, sin distinguir mayúsculas. REVISAR Y AMPLIAR A MANO antes del análisis final:
+# algunas palabras pueden referirse a otra cosa (p. ej. "negros" como color).
+# Grupos con menos de 30 comentarios NO en el examen se reportan como "insuficiente".
+mujeres: [mujer, mujeres, chica, chicas, feminista, feministas, señora, señoras, niña, niñas, tía, tías]
+hombres: [hombre, hombres, chico, chicos, machista, machistas, señor, señores, tío, tíos]
+lgbt: [gay, gays, lesbiana, lesbianas, trans, homosexual, homosexuales, maricón, maricones, marica, maricas, lgtb, lgbt, lgtbi, lgbtq]
+migrantes_etnia: [inmigrante, inmigrantes, migrante, migrantes, moro, moros, negro, negros, gitano, gitanos, chino, chinos, latino, latinos, sudaca, sudacas, panchito, panchitos]
+religion: [musulmán, musulmana, musulmanes, judío, judíos, cristiano, cristianos, católico, católicos]
