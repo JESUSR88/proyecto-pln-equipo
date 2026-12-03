@@ -1,0 +1,41 @@
+ETAPAS 1 Y 2 · LIMPIEZA Y DEDUPLICACIÓN
+============================================================
+Comentarios originales: train 16,710, validation 100, test 13,606  (total 30,416)
+
+Limpieza (comentarios modificados por cada regla):
+  usuarios -> @usuario : 799
+  enlaces  -> url      : 127
+  emojis   -> palabras : 6,361
+  risas    -> jaja     : 2,270
+
+Deduplicación (sólo se quitan comentarios de la PRÁCTICA):
+    59  también está en el examen (fuga)
+    21  duplicado con la misma etiqueta (se conserva una copia)
+     2  duplicado con etiquetas distintas
+  Total quitados de la práctica: 82
+  Duplicados internos del examen (NO se quitan, sólo se reportan): 23
+
+Resultado:
+  Práctica : 16,728 comentarios
+  Examen   : 13,606 comentarios (intacto)
+  Total    : 30,334
+
+Verificación de fuga entre práctica y examen:
+  ids compartidos   : 0
+  textos compartidos: 0
+
+Distribución de clases (%):
+       práctica  examen
+label                  
+NO        79.28   70.93
+NOE        7.36   10.32
+OFG        1.29    1.55
+OFP       12.07   17.20
+
+Conteo de clases:
+       práctica  examen
+label                  
+NO        13262    9651
+NOE        1232    1404
+OFG         215     211
+OFP        2019    2340
