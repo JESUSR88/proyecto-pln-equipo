@@ -1,0 +1,10 @@
+# Sólo para RoBERTuito (M3 y M4). Pensado para Google Colab con GPU, que ya trae torch, transformers,
+# pandas y scikit-learn. En Colab se instala así (ver notebooks/colab_proyecto_completo.ipynb):
+#   pip install emoji imbalanced-learn pysentimiento
+# Versiones de referencia si se instala fuera de Colab:
+torch>=2.3
+transformers>=4.44
+accelerate>=0.33
+pysentimiento>=0.7
+emoji>=2.10
+imbalanced-learn>=0.12

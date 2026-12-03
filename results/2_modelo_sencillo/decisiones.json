@@ -1,0 +1,14 @@
+{
+  "C_elegidos": {
+    "M1": 128.0,
+    "M2": 2.0
+  },
+  "factores_exigencia_M1": {
+    "NO": 1.0,
+    "NOE": 1.6818,
+    "OFG": 22.6274,
+    "OFP": 2.8284
+  },
+  "dimension_tfidf_final": 144654,
+  "semilla": 42
+}
