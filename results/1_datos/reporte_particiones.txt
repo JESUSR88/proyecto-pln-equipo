@@ -1,0 +1,32 @@
+ETAPA 3 · PARTICIONES
+============================================================
+Total: 30,334 = práctica 16,728 (55.1%) + examen 13,606 (44.9%)
+Práctica dividida en 5 grupos estratificados por clase x influencer (semilla 42).
+
+Reparto en cada ronda:
+ ronda  estudio  % estudio  evaluacion  % evaluacion  OFG estudio  OFG evaluacion
+     1    13382      44.12        3346         11.03          172              43
+     2    13382      44.12        3346         11.03          172              43
+     3    13382      44.12        3346         11.03          172              43
+     4    13383      44.12        3345         11.03          172              43
+     5    13383      44.12        3345         11.03          172              43
+
+Distribución de clases por grupo (%):
+label     NO   NOE   OFG    OFP
+fold                           
+0      79.29  7.35  1.29  12.07
+1      79.29  7.35  1.29  12.07
+2      79.26  7.38  1.29  12.07
+3      79.28  7.38  1.29  12.05
+4      79.28  7.35  1.29  12.08
+
+Máxima diferencia en % de un influencer entre grupos: 0.09 puntos porcentuales
+
+Verificación de fuga:
+  ids compartidos práctica-examen    : 0
+  textos compartidos práctica-examen : 0
+  textos repetidos entre grupos       : 0
+
+Comentarios del examen casi idénticos a uno de la práctica (similitud >= 0.9): 111 (0.82%)
+  por clase: {'OFP': 45, 'NO': 42, 'NOE': 24}
+  (no se quitan; la etapa de evaluación repite las métricas sin ellos como control)
