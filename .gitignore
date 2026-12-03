@@ -226,11 +226,25 @@ __marimo__/
 # Archivos específicos del proyecto de PLN
 # ==========================================
 
-# Datos originales y procesados
-data/raw/
-data/processed/
+# Datos con texto de comentarios: no se suben (ver data/README.md).
+# Se conservan solo los .gitkeep para que las carpetas existan en el repositorio.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Resultados que contienen texto de comentarios (se regeneran con src/4_evaluacion/paso6_errores.py)
+results/5_errores/errores_para_revisar_*.csv
+results/5_errores/cambios_por_peso_*.csv
+
+# Probabilidades intermedias de RoBERTuito (se regeneran con GPU; ver README)
+results/3_robertuito/corridas/*
+!results/3_robertuito/corridas/.gitkeep
 
 # Modelos y pesos entrenados
+# model.safetensors de RoBERTuito M4 pesa ~435 MB y GitHub rechaza archivos de más de 100 MB
+# (ver models/robertuito_M4/LEEME.txt)
+*.safetensors
 *.pt
 *.pth
 *.ckpt
