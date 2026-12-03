@@ -1,0 +1,8 @@
+Modelo M4 (RoBERTuito con peso extra). Debe contener 4 archivos:
+  config.json, tokenizer.json, tokenizer_config.json y model.safetensors (435,185,232 bytes).
+
+model.safetensors es demasiado grande para un zip. Si falta, copiarlo de Google Drive:
+  Mi unidad > proyecto_offendes_final > models > robertuito_M4 > model.safetensors
+o regenerarlo con GPU (≈ 10 min):  python src/5_demo/paso7_guardar_modelos.py --robertuito
+
+Sin ese archivo, demo.py funciona igual y muestra sólo M1 y M2.
