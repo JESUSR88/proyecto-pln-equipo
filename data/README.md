@@ -40,6 +40,10 @@ Tras la limpieza y la deduplicación (`results/1_datos/reporte_limpieza.txt`):
 - El nombre del influencer y su género (`influencer`, `influencer_gender`) se conservan sólo para estratificar las
   particiones y para el análisis de sesgo; no se usan como entrada de los modelos.
 
+- El modelo guardado `models/modelo_sencillo/modelo_sencillo.joblib` conserva el vocabulario del TF-IDF (unigramas y
+  bigramas de palabras y fragmentos de 2 a 5 caracteres), no los comentarios completos. Si se prefiere no distribuirlo,
+  se regenera con `python src/5_demo/paso7_guardar_modelos.py`.
+
 ## Decisiones de preparación
 - **Limpieza** (`src/1_datos/limpieza.py`): usuarios → `@usuario`; enlaces → `url`; emojis → palabras en español
   (librería `emoji`); risas → `jaja`; letras repetidas → máximo 2; espacios normalizados.
